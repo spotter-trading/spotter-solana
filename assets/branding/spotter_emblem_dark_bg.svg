@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 791.32 486.97">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2459d6;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_4" data-name="Layer 4">
+    <g>
+      <path class="cls-1" d="M741.36,149.82L791.32,0h-402.88c-33.92,0-64.04,21.71-74.77,53.89l-49.96,149.81h402.87c33.93,0,64.05-21.7,74.78-53.89"/>
+      <path class="cls-2" d="M124.74,283.26c-33.93,0-64.05,21.71-74.78,53.89L0,486.97h402.88c33.93,0,64.04-21.7,74.77-53.89l49.97-149.82H124.74Z"/>
+    </g>
+  </g>
+</svg>

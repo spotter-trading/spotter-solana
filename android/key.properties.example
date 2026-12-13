@@ -1,0 +1,6 @@
+# Copy this file to android/key.properties (git-ignored) and fill in your
+# Play Store upload keystore details before running `flutter build appbundle --release`.
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=/absolute/path/to/spotter-upload-keystore.jks
